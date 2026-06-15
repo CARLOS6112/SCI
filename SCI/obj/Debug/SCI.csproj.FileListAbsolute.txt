@@ -1,0 +1,14 @@
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\bin\Debug\SCI.exe.config
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\bin\Debug\SCI.exe
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\bin\Debug\SCI.pdb
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.csproj.AssemblyReference.cache
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.csproj.CoreCompileInputs.cache
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.exe
+C:\Users\DAVID\Desktop\Encargo_2314\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.pdb
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\bin\Debug\SCI.exe.config
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\bin\Debug\SCI.exe
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\bin\Debug\SCI.pdb
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.exe
+C:\Users\USER\Downloads\Sistema de Control de Incendios (5)\Sistema de Control de Incendios\SCI_V2\SCI\SCI\obj\Debug\SCI.pdb

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A38595C-EEF4-42EE-B926-EB37B53E7D29}|SCI\\SCI.csproj|c:\\users\\user\\downloads\\sistema de control de incendios (5)\\sistema de control de incendios\\sci_v2\\sci\\sci\\panelcentral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A38595C-EEF4-42EE-B926-EB37B53E7D29}|SCI\\SCI.csproj|solutionrelative:sci\\panelcentral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A38595C-EEF4-42EE-B926-EB37B53E7D29}|SCI\\SCI.csproj|C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\sci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A38595C-EEF4-42EE-B926-EB37B53E7D29}|SCI\\SCI.csproj|solutionrelative:sci\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A38595C-EEF4-42EE-B926-EB37B53E7D29}|SCI\\SCI.csproj|C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\sci\\sensordireccionable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A38595C-EEF4-42EE-B926-EB37B53E7D29}|SCI\\SCI.csproj|solutionrelative:sci\\sensordireccionable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PanelCentral.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\SCI\\PanelCentral.cs",
+              "RelativeDocumentMoniker": "SCI\\PanelCentral.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\SCI\\PanelCentral.cs",
+              "RelativeToolTip": "SCI\\PanelCentral.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwDEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:32:53.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SensorDireccionable.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\SCI\\SensorDireccionable.cs",
+              "RelativeDocumentMoniker": "SCI\\SensorDireccionable.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\SCI\\SensorDireccionable.cs",
+              "RelativeToolTip": "SCI\\SensorDireccionable.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:32:29.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\SCI\\Program.cs",
+              "RelativeDocumentMoniker": "SCI\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Sistema de Control de Incendios (5)\\Sistema de Control de Incendios\\SCI_V2\\SCI\\SCI\\Program.cs",
+              "RelativeToolTip": "SCI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T16:30:05.803Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
